@@ -1,6 +1,7 @@
 [
   {
     "package": "chdb",
-    "url": "https://github.com/chdb-io/chdb-r"
+    "url": "https://github.com/chdb-io/chdb-r",
+    "branch": "*release"
   }
 ]
